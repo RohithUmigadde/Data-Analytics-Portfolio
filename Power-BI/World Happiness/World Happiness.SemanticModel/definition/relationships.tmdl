@@ -1,0 +1,4 @@
+relationship AutoDetected_d2b9872c-4c27-4fcf-bb40-1d2622dbc5f9
+	fromColumn: Happiness_Report.Generosity
+	toColumn: World_Happiness_Data_2015.Generosity
+

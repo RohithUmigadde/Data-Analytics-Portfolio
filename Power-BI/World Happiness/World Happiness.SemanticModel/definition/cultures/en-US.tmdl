@@ -1,0 +1,2834 @@
+cultureInfo en-US
+
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "happiness_report": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Happiness_Report"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "happiness report": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Happiness_Report": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "report": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "happiness information": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "happiness commentary": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "happiness description": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "happiness presentation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "happiness statement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "information": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "commentary": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "description": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "presentation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "statement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        }
+			      ]
+			    },
+			    "happiness_report.overall_rank": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Happiness_Report",
+			          "ConceptualProperty": "Overall rank"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "overall rank": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "happiness_report.country_or_region": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Happiness_Report",
+			          "ConceptualProperty": "Country or region"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "country or region": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "country region": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "country location": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.833
+			          }
+			        },
+			        {
+			          "nation or region": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "location or region": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "country province": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "country area": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "country district": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "country section": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "country zone": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "country continent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "country or location": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.677
+			          }
+			        },
+			        {
+			          "Country": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "happiness_report.score": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Happiness_Report",
+			          "ConceptualProperty": "Score"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "score": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "notch": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "slash": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "groove": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "nick": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "cut": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "mark": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "tally": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "grade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "result": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        }
+			      ]
+			    },
+			    "happiness_report.GDP_per_capita": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Happiness_Report",
+			          "ConceptualProperty": "GDP per capita"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "GDP per capita": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "happiness_report.social_support": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Happiness_Report",
+			          "ConceptualProperty": "Social support"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "social support": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "support": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "social assistance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "social cooperation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "social maintenance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "social sustenance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "social validation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "social verification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "assistance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "cooperation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "maintenance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "sustenance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        }
+			      ]
+			    },
+			    "happiness_report.healthy_life_expectancy": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Happiness_Report",
+			          "ConceptualProperty": "Healthy life expectancy"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "healthy life expectancy": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "expectancy": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "life expectancy": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "healthy life expectation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "healthy life anticipation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "healthy life suspense": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "healthy life belief": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "healthy life probability": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "life expectation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "life anticipation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "life suspense": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "life belief": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "life probability": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        }
+			      ]
+			    },
+			    "happiness_report.freedom_to_make_life_choices": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Happiness_Report",
+			          "ConceptualProperty": "Freedom to make life choices"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "freedom to make life choices": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "freedom to make life choice": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "liberty to make life choice": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.52
+			          }
+			        },
+			        {
+			          "autonomy to make life choice": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.52
+			          }
+			        },
+			        {
+			          "independence to make life choice": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.52
+			          }
+			        },
+			        {
+			          "sovereignty to make life choice": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.52
+			          }
+			        },
+			        {
+			          "self-determination to make life choice": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.504
+			          }
+			        },
+			        {
+			          "choice to make life choice": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.504
+			          }
+			        },
+			        {
+			          "looseness to make life choice": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.494
+			          }
+			        },
+			        {
+			          "openness to make life choice": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.494
+			          }
+			        },
+			        {
+			          "inventiveness to make life choice": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.494
+			          }
+			        },
+			        {
+			          "nonconformity to make life choice": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.494
+			          }
+			        }
+			      ]
+			    },
+			    "happiness_report.generosity": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Happiness_Report",
+			          "ConceptualProperty": "Generosity"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "generosity": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "kindness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "bigheartedness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "openhandedness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "liberality": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "bounty": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "bounteousness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "munificence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "open-handedness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "charity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "happiness_report.perception_of_corruption": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Happiness_Report",
+			          "ConceptualProperty": "Perceptions of corruption"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "perception of corruption": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "perception": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "insight of corruption": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "awareness of corruption": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "acuity of corruption": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "discernment of corruption": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "observation of corruption": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "sensitivity of corruption": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "insight": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "awareness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "acuity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "discernment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        }
+			      ]
+			    },
+			    "world_happiness_data_2015": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "World_Happiness_Data_2015"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "world happiness data 2015": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "World_Happiness_Data_2015": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "data 2015": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "happiness data 2015": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "world happiness information 2015": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "world happiness fact 2015": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "world happiness info 2015": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "world happiness statistic 2015": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "happiness information 2015": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "happiness fact 2015": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "happiness info 2015": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "happiness statistic 2015": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "information 2015": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "fact 2015": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        }
+			      ]
+			    },
+			    "world_happiness_data_2015.country": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "World_Happiness_Data_2015",
+			          "ConceptualProperty": "Country"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "country": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "nation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "location": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        }
+			      ]
+			    },
+			    "world_happiness_data_2015.region": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "World_Happiness_Data_2015",
+			          "ConceptualProperty": "Region"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "region": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "location": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.818
+			          }
+			        },
+			        {
+			          "province": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "area": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "district": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "section": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "zone": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "continent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "world_happiness_data_2015.happiness_rank": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "World_Happiness_Data_2015",
+			          "ConceptualProperty": "Happiness Rank"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "happiness rank": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "world_happiness_data_2015.happiness_score": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "World_Happiness_Data_2015",
+			          "ConceptualProperty": "Happiness Score"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "happiness score": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "happiness notch": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "happiness slash": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "happiness groove": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "happiness nick": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "happiness cut": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "happiness mark": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "happiness total": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "happiness tally": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "happiness grade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "happiness result": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        }
+			      ]
+			    },
+			    "world_happiness_data_2015.standard_error": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "World_Happiness_Data_2015",
+			          "ConceptualProperty": "Standard Error"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "standard error": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "error": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "standard booboo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "standard inaccuracy": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "standard miscalculation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "standard slipup": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "booboo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "inaccuracy": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "miscalculation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "slipup": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "standard mistake": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "standard fault": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "world_happiness_data_2015.economy_GDP_per_capita": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "World_Happiness_Data_2015",
+			          "ConceptualProperty": "Economy (GDP per Capita)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "economy (GDP per capita)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "economy": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "world_happiness_data_2015.family": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "World_Happiness_Data_2015",
+			          "ConceptualProperty": "Family"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "family": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "domestic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "household": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "personal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "intimate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "private": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "clan": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "person": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "kinfolk": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        }
+			      ]
+			    },
+			    "world_happiness_data_2015.health_life_expectancy": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "World_Happiness_Data_2015",
+			          "ConceptualProperty": "Health (Life Expectancy)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "health (life expectancy)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "health": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "world_happiness_data_2015.freedom": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "World_Happiness_Data_2015",
+			          "ConceptualProperty": "Freedom"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "freedom": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "liberty": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "autonomy": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "independence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "sovereignty": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "self-determination": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "choice": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "looseness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "openness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "inventiveness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "nonconformity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        }
+			      ]
+			    },
+			    "world_happiness_data_2015.trust_government_corruption": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "World_Happiness_Data_2015",
+			          "ConceptualProperty": "Trust (Government Corruption)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "trust (government corruption)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "trust": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "world_happiness_data_2015.generosity": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "World_Happiness_Data_2015",
+			          "ConceptualProperty": "Generosity"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "generosity": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "kindness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "bigheartedness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "openhandedness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "liberality": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "bounty": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "bounteousness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "munificence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "open-handedness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "charity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "world_happiness_data_2015.dystopia_residual": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "World_Happiness_Data_2015",
+			          "ConceptualProperty": "Dystopia Residual"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dystopia residual": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "residual": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "remaining": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "outstanding": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "lingering": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "enduring": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "lasting": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "happiness_report_has_world_happiness_data_2015": {
+			      "Binding": {
+			        "ConceptualEntity": "Happiness_Report"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "happiness_report": {
+			          "Target": {
+			            "Entity": "happiness_report"
+			          }
+			        },
+			        "world_happiness_data_2015": {
+			          "Target": {
+			            "Entity": "world_happiness_data_2015"
+			          },
+			          "Nouns": [
+			            {
+			              "generosity": {
+			                "State": "Generated"
+			              }
+			            }
+			          ]
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "happiness_report"
+			            },
+			            "Object": {
+			              "Role": "world_happiness_data_2015"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "happiness_reports_have_world_happiness_data_2015"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "world_happiness_data_2015"
+			            },
+			            "Object": {
+			              "Role": "happiness_report"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "world_happiness_data_2015_have_happiness_reports"
+			        }
+			      ]
+			    },
+			    "world_happiness_data_2015_has_dystopia_residual": {
+			      "Binding": {
+			        "ConceptualEntity": "World_Happiness_Data_2015"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "world_happiness_data_2015": {
+			          "Target": {
+			            "Entity": "world_happiness_data_2015"
+			          }
+			        },
+			        "world_happiness_data_2015.dystopia_residual": {
+			          "Target": {
+			            "Entity": "world_happiness_data_2015.dystopia_residual"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "world_happiness_data_2015"
+			            },
+			            "Object": {
+			              "Role": "world_happiness_data_2015.dystopia_residual"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "world_happiness_data_2015_have_dystopia_residuals"
+			        }
+			      ]
+			    },
+			    "world_happiness_data_2015_has_generosity": {
+			      "Binding": {
+			        "ConceptualEntity": "World_Happiness_Data_2015"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "world_happiness_data_2015": {
+			          "Target": {
+			            "Entity": "world_happiness_data_2015"
+			          }
+			        },
+			        "world_happiness_data_2015.generosity": {
+			          "Target": {
+			            "Entity": "world_happiness_data_2015.generosity"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "world_happiness_data_2015"
+			            },
+			            "Object": {
+			              "Role": "world_happiness_data_2015.generosity"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "world_happiness_data_2015_have_generosities"
+			        }
+			      ]
+			    },
+			    "world_happiness_data_2015_has_trust_government_corruption": {
+			      "Binding": {
+			        "ConceptualEntity": "World_Happiness_Data_2015"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "world_happiness_data_2015": {
+			          "Target": {
+			            "Entity": "world_happiness_data_2015"
+			          }
+			        },
+			        "world_happiness_data_2015.trust_government_corruption": {
+			          "Target": {
+			            "Entity": "world_happiness_data_2015.trust_government_corruption"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "world_happiness_data_2015"
+			            },
+			            "Object": {
+			              "Role": "world_happiness_data_2015.trust_government_corruption"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "world_happiness_data_2015_have_trust_government_corruption"
+			        }
+			      ]
+			    },
+			    "world_happiness_data_2015_has_freedom": {
+			      "Binding": {
+			        "ConceptualEntity": "World_Happiness_Data_2015"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "world_happiness_data_2015": {
+			          "Target": {
+			            "Entity": "world_happiness_data_2015"
+			          }
+			        },
+			        "world_happiness_data_2015.freedom": {
+			          "Target": {
+			            "Entity": "world_happiness_data_2015.freedom"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "world_happiness_data_2015"
+			            },
+			            "Object": {
+			              "Role": "world_happiness_data_2015.freedom"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "world_happiness_data_2015_have_freedoms"
+			        }
+			      ]
+			    },
+			    "world_happiness_data_2015_has_health_life_expectancy": {
+			      "Binding": {
+			        "ConceptualEntity": "World_Happiness_Data_2015"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "world_happiness_data_2015": {
+			          "Target": {
+			            "Entity": "world_happiness_data_2015"
+			          }
+			        },
+			        "world_happiness_data_2015.health_life_expectancy": {
+			          "Target": {
+			            "Entity": "world_happiness_data_2015.health_life_expectancy"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "world_happiness_data_2015"
+			            },
+			            "Object": {
+			              "Role": "world_happiness_data_2015.health_life_expectancy"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "world_happiness_data_2015_have_health_life_expectancy"
+			        }
+			      ]
+			    },
+			    "world_happiness_data_2015_has_family": {
+			      "Binding": {
+			        "ConceptualEntity": "World_Happiness_Data_2015"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "world_happiness_data_2015": {
+			          "Target": {
+			            "Entity": "world_happiness_data_2015"
+			          }
+			        },
+			        "world_happiness_data_2015.family": {
+			          "Target": {
+			            "Entity": "world_happiness_data_2015.family"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "world_happiness_data_2015"
+			            },
+			            "Object": {
+			              "Role": "world_happiness_data_2015.family"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "world_happiness_data_2015_have_families"
+			        }
+			      ]
+			    },
+			    "world_happiness_data_2015_has_economy_GDP_per_capita": {
+			      "Binding": {
+			        "ConceptualEntity": "World_Happiness_Data_2015"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "world_happiness_data_2015": {
+			          "Target": {
+			            "Entity": "world_happiness_data_2015"
+			          }
+			        },
+			        "world_happiness_data_2015.economy_GDP_per_capita": {
+			          "Target": {
+			            "Entity": "world_happiness_data_2015.economy_GDP_per_capita"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "world_happiness_data_2015"
+			            },
+			            "Object": {
+			              "Role": "world_happiness_data_2015.economy_GDP_per_capita"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "world_happiness_data_2015_have_economy_GDP_per_capita"
+			        }
+			      ]
+			    },
+			    "world_happiness_data_2015_has_standard_error": {
+			      "Binding": {
+			        "ConceptualEntity": "World_Happiness_Data_2015"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "world_happiness_data_2015": {
+			          "Target": {
+			            "Entity": "world_happiness_data_2015"
+			          }
+			        },
+			        "world_happiness_data_2015.standard_error": {
+			          "Target": {
+			            "Entity": "world_happiness_data_2015.standard_error"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "world_happiness_data_2015"
+			            },
+			            "Object": {
+			              "Role": "world_happiness_data_2015.standard_error"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "world_happiness_data_2015_have_standard_errors"
+			        }
+			      ]
+			    },
+			    "world_happiness_data_2015_has_happiness_score": {
+			      "Binding": {
+			        "ConceptualEntity": "World_Happiness_Data_2015"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "world_happiness_data_2015": {
+			          "Target": {
+			            "Entity": "world_happiness_data_2015"
+			          }
+			        },
+			        "world_happiness_data_2015.happiness_score": {
+			          "Target": {
+			            "Entity": "world_happiness_data_2015.happiness_score"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "world_happiness_data_2015"
+			            },
+			            "Object": {
+			              "Role": "world_happiness_data_2015.happiness_score"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "world_happiness_data_2015_have_happiness_scores"
+			        }
+			      ]
+			    },
+			    "world_happiness_data_2015_has_happiness_rank": {
+			      "Binding": {
+			        "ConceptualEntity": "World_Happiness_Data_2015"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "world_happiness_data_2015": {
+			          "Target": {
+			            "Entity": "world_happiness_data_2015"
+			          }
+			        },
+			        "world_happiness_data_2015.happiness_rank": {
+			          "Target": {
+			            "Entity": "world_happiness_data_2015.happiness_rank"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "world_happiness_data_2015"
+			            },
+			            "Object": {
+			              "Role": "world_happiness_data_2015.happiness_rank"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "world_happiness_data_2015_have_happiness_ranks"
+			        }
+			      ]
+			    },
+			    "world_happiness_data_2015_has_region": {
+			      "Binding": {
+			        "ConceptualEntity": "World_Happiness_Data_2015"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "world_happiness_data_2015": {
+			          "Target": {
+			            "Entity": "world_happiness_data_2015"
+			          }
+			        },
+			        "world_happiness_data_2015.region": {
+			          "Target": {
+			            "Entity": "world_happiness_data_2015.region"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "world_happiness_data_2015"
+			            },
+			            "Object": {
+			              "Role": "world_happiness_data_2015.region"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "world_happiness_data_2015_have_regions"
+			        }
+			      ]
+			    },
+			    "world_happiness_data_2015_has_country": {
+			      "Binding": {
+			        "ConceptualEntity": "World_Happiness_Data_2015"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "world_happiness_data_2015": {
+			          "Target": {
+			            "Entity": "world_happiness_data_2015"
+			          }
+			        },
+			        "world_happiness_data_2015.country": {
+			          "Target": {
+			            "Entity": "world_happiness_data_2015.country"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "world_happiness_data_2015"
+			            },
+			            "Object": {
+			              "Role": "world_happiness_data_2015.country"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "world_happiness_data_2015_have_countries"
+			        }
+			      ]
+			    },
+			    "happiness_report_has_perception_of_corruption": {
+			      "Binding": {
+			        "ConceptualEntity": "Happiness_Report"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "happiness_report": {
+			          "Target": {
+			            "Entity": "happiness_report"
+			          }
+			        },
+			        "happiness_report.perception_of_corruption": {
+			          "Target": {
+			            "Entity": "happiness_report.perception_of_corruption"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "happiness_report"
+			            },
+			            "Object": {
+			              "Role": "happiness_report.perception_of_corruption"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "happiness_reports_have_perception_of_corruption"
+			        }
+			      ]
+			    },
+			    "happiness_report_has_freedom_to_make_life_choices": {
+			      "Binding": {
+			        "ConceptualEntity": "Happiness_Report"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "happiness_report": {
+			          "Target": {
+			            "Entity": "happiness_report"
+			          }
+			        },
+			        "happiness_report.freedom_to_make_life_choices": {
+			          "Target": {
+			            "Entity": "happiness_report.freedom_to_make_life_choices"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "happiness_report"
+			            },
+			            "Object": {
+			              "Role": "happiness_report.freedom_to_make_life_choices"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "happiness_reports_have_freedom_to_make_life_choices"
+			        }
+			      ]
+			    },
+			    "happiness_report_has_healthy_life_expectancy": {
+			      "Binding": {
+			        "ConceptualEntity": "Happiness_Report"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "happiness_report": {
+			          "Target": {
+			            "Entity": "happiness_report"
+			          }
+			        },
+			        "happiness_report.healthy_life_expectancy": {
+			          "Target": {
+			            "Entity": "happiness_report.healthy_life_expectancy"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "happiness_report"
+			            },
+			            "Object": {
+			              "Role": "happiness_report.healthy_life_expectancy"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "happiness_reports_have_healthy_life_expectancies"
+			        }
+			      ]
+			    },
+			    "happiness_report_has_social_support": {
+			      "Binding": {
+			        "ConceptualEntity": "Happiness_Report"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "happiness_report": {
+			          "Target": {
+			            "Entity": "happiness_report"
+			          }
+			        },
+			        "happiness_report.social_support": {
+			          "Target": {
+			            "Entity": "happiness_report.social_support"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "happiness_report"
+			            },
+			            "Object": {
+			              "Role": "happiness_report.social_support"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "happiness_reports_have_social_supports"
+			        }
+			      ]
+			    },
+			    "happiness_report_has_GDP_per_capita": {
+			      "Binding": {
+			        "ConceptualEntity": "Happiness_Report"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "happiness_report": {
+			          "Target": {
+			            "Entity": "happiness_report"
+			          }
+			        },
+			        "happiness_report.GDP_per_capita": {
+			          "Target": {
+			            "Entity": "happiness_report.GDP_per_capita"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "happiness_report"
+			            },
+			            "Object": {
+			              "Role": "happiness_report.GDP_per_capita"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "happiness_reports_have_GDP_per_capita"
+			        }
+			      ]
+			    },
+			    "happiness_report_has_score": {
+			      "Binding": {
+			        "ConceptualEntity": "Happiness_Report"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "happiness_report": {
+			          "Target": {
+			            "Entity": "happiness_report"
+			          }
+			        },
+			        "happiness_report.score": {
+			          "Target": {
+			            "Entity": "happiness_report.score"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "happiness_report"
+			            },
+			            "Object": {
+			              "Role": "happiness_report.score"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "happiness_reports_have_scores"
+			        }
+			      ]
+			    },
+			    "happiness_report_has_country_or_region": {
+			      "Binding": {
+			        "ConceptualEntity": "Happiness_Report"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "happiness_report": {
+			          "Target": {
+			            "Entity": "happiness_report"
+			          }
+			        },
+			        "happiness_report.country_or_region": {
+			          "Target": {
+			            "Entity": "happiness_report.country_or_region"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "happiness_report"
+			            },
+			            "Object": {
+			              "Role": "happiness_report.country_or_region"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "happiness_reports_have_country_or_region"
+			        }
+			      ]
+			    },
+			    "happiness_report_has_overall_rank": {
+			      "Binding": {
+			        "ConceptualEntity": "Happiness_Report"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "happiness_report": {
+			          "Target": {
+			            "Entity": "happiness_report"
+			          }
+			        },
+			        "happiness_report.overall_rank": {
+			          "Target": {
+			            "Entity": "happiness_report.overall_rank"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "happiness_report"
+			            },
+			            "Object": {
+			              "Role": "happiness_report.overall_rank"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "happiness_reports_have_overall_ranks"
+			        }
+			      ]
+			    },
+			    "world_happiness_data_2015_in_region": {
+			      "Binding": {
+			        "ConceptualEntity": "World_Happiness_Data_2015"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "world_happiness_data_2015": {
+			          "Target": {
+			            "Entity": "world_happiness_data_2015"
+			          }
+			        },
+			        "world_happiness_data_2015.region": {
+			          "Target": {
+			            "Entity": "world_happiness_data_2015.region"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "Where": {
+			          "Role": "world_happiness_data_2015.region"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "world_happiness_data_2015"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "world_happiness_data_2015.region"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "world_happiness_data_2015_are_in_regions"
+			        }
+			      ]
+			    },
+			    "world_happiness_data_2015_in_country": {
+			      "Binding": {
+			        "ConceptualEntity": "World_Happiness_Data_2015"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "world_happiness_data_2015": {
+			          "Target": {
+			            "Entity": "world_happiness_data_2015"
+			          }
+			        },
+			        "world_happiness_data_2015.country": {
+			          "Target": {
+			            "Entity": "world_happiness_data_2015.country"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "Where": {
+			          "Role": "world_happiness_data_2015.country"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "world_happiness_data_2015"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "world_happiness_data_2015.country"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "world_happiness_data_2015_are_in_countries"
+			        }
+			      ]
+			    },
+			    "happiness_report_in_country_or_region": {
+			      "Binding": {
+			        "ConceptualEntity": "Happiness_Report"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "happiness_report": {
+			          "Target": {
+			            "Entity": "happiness_report"
+			          }
+			        },
+			        "happiness_report.country_or_region": {
+			          "Target": {
+			            "Entity": "happiness_report.country_or_region"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "Where": {
+			          "Role": "happiness_report.country_or_region"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "happiness_report"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "happiness_report.country_or_region"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "happiness_reports_are_in_country_or_region"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+

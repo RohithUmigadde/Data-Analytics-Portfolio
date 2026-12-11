@@ -1,0 +1,135 @@
+table World_Happiness_Data_2015
+	lineageTag: 3137d144-25d4-4670-96c6-4a2cd90b16c9
+
+	column Country
+		dataType: string
+		lineageTag: 629dcc21-f968-4c69-be67-5e6e80cb28eb
+		summarizeBy: none
+		sourceColumn: Country
+
+		annotation SummarizationSetBy = Automatic
+
+	column Region
+		dataType: string
+		lineageTag: 5f05306d-5ffc-453c-ada5-662b4dc558d1
+		summarizeBy: none
+		sourceColumn: Region
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Happiness Rank'
+		dataType: int64
+		formatString: 0
+		lineageTag: 9bb683dc-4d4a-45b5-9b17-436a289dea84
+		summarizeBy: none
+		sourceColumn: Happiness Rank
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Happiness Score'
+		dataType: double
+		lineageTag: 93e70191-8663-41bc-b5f4-6d4e610b86e1
+		summarizeBy: none
+		sourceColumn: Happiness Score
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Standard Error'
+		dataType: double
+		lineageTag: ca0122c2-31c6-4f94-9bb8-6af5275b0623
+		summarizeBy: none
+		sourceColumn: Standard Error
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Economy (GDP per Capita)'
+		dataType: double
+		lineageTag: e13d5314-8e90-4d64-b06b-2a2f6e615345
+		summarizeBy: none
+		sourceColumn: Economy (GDP per Capita)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Family
+		dataType: double
+		lineageTag: 7384d2f1-f6f6-43b5-9fbd-356f2704cb0e
+		summarizeBy: none
+		sourceColumn: Family
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Health (Life Expectancy)'
+		dataType: double
+		lineageTag: 35a9bf08-5fa4-4a09-b663-3e58482fa242
+		summarizeBy: none
+		sourceColumn: Health (Life Expectancy)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Freedom
+		dataType: double
+		lineageTag: dec025ed-d1b8-4a3d-bdfc-937d8c8f7fc8
+		summarizeBy: none
+		sourceColumn: Freedom
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Trust (Government Corruption)'
+		dataType: double
+		lineageTag: c0c0c41a-efb2-4f11-9f29-5972c3428a45
+		summarizeBy: none
+		sourceColumn: Trust (Government Corruption)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Generosity
+		dataType: double
+		lineageTag: da196705-82ec-466c-9c0b-8cb2e9580762
+		summarizeBy: none
+		sourceColumn: Generosity
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Dystopia Residual'
+		dataType: double
+		lineageTag: e6688844-98c6-42c8-a5af-0333150e572e
+		summarizeBy: none
+		sourceColumn: Dystopia Residual
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition World_Happiness_Data_2015 = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("D:\Documents\Data Analyst\PowerBI\Power BI Materials\Module 2 - Build Our First Project in Power BI\Project1_dataset_PracticeOpportunity.csv"),[Delimiter=",", Columns=12, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Country", type text}, {"Region", type text}, {"Happiness Rank", Int64.Type}, {"Happiness Score", type number}, {"Standard Error", type number}, {"Economy (GDP per Capita)", type number}, {"Family", type number}, {"Health (Life Expectancy)", type number}, {"Freedom", type number}, {"Trust (Government Corruption)", type number}, {"Generosity", type number}, {"Dystopia Residual", type number}}),
+				    #"Uppercased Text" = Table.TransformColumns(#"Changed Type",{{"Region", Text.Upper, type text}}),
+				    #"Replaced Value" = Table.ReplaceValue(#"Uppercased Text","AND","&",Replacer.ReplaceText,{"Region"}),
+				    #"Rounded Off" = Table.TransformColumns(#"Replaced Value",{{"Dystopia Residual", each Number.Round(_, 3), type number}})
+				in
+				    #"Rounded Off"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

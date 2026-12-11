@@ -1,0 +1,107 @@
+table Happiness_Report
+	lineageTag: 25beb971-be34-4404-9939-dfaf55ec4921
+
+	column 'Overall rank'
+		dataType: int64
+		formatString: 0
+		lineageTag: 991ebb2d-f961-41e5-a49d-45c3041e7e9d
+		summarizeBy: sum
+		sourceColumn: Overall rank
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Country or region'
+		dataType: string
+		lineageTag: 715888f5-e28f-4cd1-a7d3-f4c778d19848
+		summarizeBy: none
+		sourceColumn: Country or region
+
+		annotation SummarizationSetBy = Automatic
+
+	column Score
+		dataType: double
+		lineageTag: 310ca78b-329c-41a2-ae9b-7f1f8862ffee
+		summarizeBy: sum
+		sourceColumn: Score
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'GDP per capita'
+		dataType: double
+		lineageTag: eb39f9f1-5b93-4435-9c54-77dac8565099
+		summarizeBy: sum
+		sourceColumn: GDP per capita
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Social support'
+		dataType: double
+		lineageTag: c1d39f88-6c43-4be8-aa58-c5f7b5795a03
+		summarizeBy: sum
+		sourceColumn: Social support
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Healthy life expectancy'
+		dataType: double
+		lineageTag: 7f838d01-2691-4f08-afb7-9235d437dc47
+		summarizeBy: sum
+		sourceColumn: Healthy life expectancy
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Freedom to make life choices'
+		dataType: double
+		lineageTag: 288cf592-a421-4d00-a71d-b4e44cf37166
+		summarizeBy: sum
+		sourceColumn: Freedom to make life choices
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Generosity
+		dataType: double
+		lineageTag: 4e31ead2-a4db-4893-af0e-592be376d7c4
+		summarizeBy: none
+		sourceColumn: Generosity
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Perceptions of corruption'
+		dataType: double
+		lineageTag: e73b6413-37e1-4ac1-9f58-4a1f6dd47c7f
+		summarizeBy: sum
+		sourceColumn: Perceptions of corruption
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition Happiness_Report = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("D:\Documents\Data Analyst\PowerBI\Power BI Materials\Module 2 - Build Our First Project in Power BI\Project1_dataset.csv"),[Delimiter=",", Columns=9, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Overall rank", Int64.Type}, {"Country or region", type text}, {"Score", type number}, {"GDP per capita", type number}, {"Social support", type number}, {"Healthy life expectancy", type number}, {"Freedom to make life choices", type number}, {"Generosity", type number}, {"Perceptions of corruption", type number}}),
+				    #"Sorted Rows" = Table.Sort(#"Changed Type",{{"Overall rank", Order.Ascending}}),
+				    #"Capitalized Each Word" = Table.TransformColumns(#"Sorted Rows",{{"Country or region", Text.Proper, type text}}),
+				    #"Rounded Off" = Table.TransformColumns(#"Capitalized Each Word",{{"Perceptions of corruption", each Number.Round(_, 2), type number}})
+				in
+				    #"Rounded Off"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

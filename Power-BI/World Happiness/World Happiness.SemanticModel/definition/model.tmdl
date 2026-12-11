@@ -1,0 +1,20 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-IN
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["Happiness_Report","World_Happiness_Data_2015"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Happiness_Report
+ref table World_Happiness_Data_2015
+
+ref cultureInfo en-US
+
