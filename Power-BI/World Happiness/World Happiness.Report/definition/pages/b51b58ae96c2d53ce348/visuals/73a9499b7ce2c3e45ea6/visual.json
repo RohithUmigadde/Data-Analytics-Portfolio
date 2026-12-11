@@ -1,0 +1,122 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "73a9499b7ce2c3e45ea6",
+  "position": {
+    "x": 20.599016540008943,
+    "y": 158.45397338468416,
+    "z": 4000,
+    "height": 261.44905608472885,
+    "width": 283.63261235858465,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Happiness_Report"
+                    }
+                  },
+                  "Property": "Country or region"
+                }
+              },
+              "queryRef": "Happiness_Report.Country or region",
+              "nativeQueryRef": "Country or region",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Happiness_Report"
+                        }
+                      },
+                      "Property": "Score"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(Happiness_Report.Score)",
+              "nativeQueryRef": "Happiness Score",
+              "displayName": "Happiness Score"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Aggregation": {
+                "Expression": {
+                  "Column": {
+                    "Expression": {
+                      "SourceRef": {
+                        "Entity": "Happiness_Report"
+                      }
+                    },
+                    "Property": "Score"
+                  }
+                },
+                "Function": 0
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "30b3080d9e27373eea8a",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Happiness_Report"
+              }
+            },
+            "Property": "Country or region"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "e9b6a1888c84124a622d",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Happiness_Report"
+                  }
+                },
+                "Property": "Score"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}
