@@ -38,6 +38,7 @@ SQL queries and data analysis projects will be added here.
 
 ## Repository Structure
 
+```text
 Data-Engineering-Analytics-Portfolio/
 │
 ├── Data-Engineering/
@@ -55,6 +56,7 @@ Data-Engineering-Analytics-Portfolio/
 ├── Tableau/
 │
 └── README.md
+```
 
 ## Career Objective
 
