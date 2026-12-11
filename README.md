@@ -1,4 +1,4 @@
-# Data Analytics Portfolio
+# Data-Engineering-Analytics Portfolio
 
 **Rohith Umigadde | Data Analyst & Data Engineer | SQL | Snowflake | Power BI | Tableau | Python**
 
