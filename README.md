@@ -38,16 +38,21 @@ SQL queries and data analysis projects will be added here.
 
 ## Repository Structure
 
-Data-Analytics-Portfolio/
+Data-Engineering-Analytics-Portfolio/
+│
+├── Data-Engineering/
+│   ├── Snowflake/
+│   ├── AWS-S3/
+│   └── ETL-Pipelines/
+│
+├── Data-Analytics/
+│   ├── SQL/
+│   └── Python/
 │
 ├── Power-BI/
-│   └── World Happiness/
+│   └── World-Happiness/
 │
 ├── Tableau/
-│
-├── SQL/
-│
-├── Python/
 │
 └── README.md
 
